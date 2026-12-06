@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06
+
+- README reworked (Nika Tolordava / nitaru.github.io inspo): one-line hook, numbered sections 01-06, Skills table gains a Where column (Production / Lab / Learning), new 04 What broke postmortems section, UniFi facts corrected to live (gateway + Trusted VLAN on U7 Lite adopted, IoT/Guest staged, lab stays on RAX80 by design).
+
 ## 2026-11-22
 
 - Profile repo made public and README replaced with v2: SlyBuilds + Sylvect personal brand, featured Ansible Linux Infrastructure Lab, homelab stack, grouped projects. Prior placeholder README (2023) preserved in git history.
