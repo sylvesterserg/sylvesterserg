@@ -60,6 +60,7 @@ No buzzword list — each skill links to the work, and the **Where** column says
 | Compliance automation (CIS / STIG) | Lab | [Linux Automation Toolkit](https://github.com/sylvesterserg/linux-automation-toolkit) — Ansible + OpenSCAP, HTML/XML audit reporting |
 | Virtualization (Proxmox) | Lab | Ansible Lab (Proxmox VE host) + [Homelab Command Center](https://github.com/sylvesterserg/homelab-command-center) (Proxmox API tooling in Python) |
 | Technical documentation | Production + Lab | Deployment SOPs, architecture docs, and troubleshooting notes in every project repo; build logs on [SlyBuilds](https://slybuilds.substack.com) |
+| Workflow automation (n8n) | Production | [Sylvect Lead Intake](https://sylvect.biz) — live Worker + n8n + Zoho pipeline; Content Distributor + Social Publisher workflows for approval-gated publishing |
 | Identity & access (Keycloak, joiner-mover-leaver) | Learning | In build — joiner flow tested; mover/leaver not yet tested, not claimed as complete |
 
 **Open to:** remote Linux / infrastructure / systems roles where documented, automated work matters. Based in the NJ / NYC metro.
@@ -100,6 +101,8 @@ Scope, honestly: one managed node, private lab network, HTTP only. No fleet, AWS
 | **[Ansible Linux Infrastructure Lab](https://github.com/sylvesterserg/ansible-linux-infrastructure-lab)** | Ansible + Proxmox + Rocky Linux deployment with SOPs, architecture docs, troubleshooting notes, and screenshot evidence. CI-validated. |
 | **[Linux Automation Toolkit](https://github.com/sylvesterserg/linux-automation-toolkit)** | Ansible + OpenSCAP automation for audit-ready compliance reporting on Red Hat systems — CIS/STIG scans with HTML and XML report generation. |
 | **[Homelab Command Center](https://github.com/sylvesterserg/homelab-command-center)** | One dark dashboard for an entire Proxmox homelab: node health, every guest, service launchers, storage. Python snapshot script + full build log. |
+| **[Sylvect Lead Intake](https://sylvect.biz)** | The pipeline behind sylvect.biz's contact forms: Cloudflare Worker → n8n validation, redaction, and dedupe → Zoho CRM lead + next-business-day triage task + phone ping, with a paired error-relay workflow. Live in production. |
+| **Content Distributor + Social Publisher (n8n)** | Approval-gated publishing pipeline: one Substack article becomes Threads, Instagram, LinkedIn, and short-form variants; the Publisher posts only per-channel approvals, with platform tokens in n8n's encrypted credential store. |
 
 ### Portfolio & brand
 
