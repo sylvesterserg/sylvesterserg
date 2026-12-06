@@ -2,6 +2,8 @@
 
 ## 2026-12-06
 
+- Added a grouped Tech Stack section (virtualization/compute, operating systems, automation & CI, networking, identity & security, business & content), mirrored on sylvesterserg.github.io.
+
 - Added n8n work: Workflow automation (n8n) skill row (Production) and two project rows — Sylvect Lead Intake (live) and Content Distributor + Social Publisher.
 
 - Links line now leads with the portfolio site (https://sylvesterserg.github.io/), the terminal-style visual version of this profile.
