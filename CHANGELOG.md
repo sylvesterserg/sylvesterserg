@@ -2,6 +2,8 @@
 
 ## 2026-12-06
 
+- Added n8n work: Workflow automation (n8n) skill row (Production) and two project rows — Sylvect Lead Intake (live) and Content Distributor + Social Publisher.
+
 - Links line now leads with the portfolio site (https://sylvesterserg.github.io/), the terminal-style visual version of this profile.
 - README reworked (Nika Tolordava / nitaru.github.io inspo): one-line hook, numbered sections 01-06, Skills table gains a Where column (Production / Lab / Learning), new 04 What broke postmortems section, UniFi facts corrected to live (gateway + Trusted VLAN on U7 Lite adopted, IoT/Guest staged, lab stays on RAX80 by design).
 
