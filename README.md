@@ -42,6 +42,15 @@ Where I test infrastructure, automation, and identity before it touches anyone e
 - **Networking:** UniFi Cloud Gateway Ultra at the edge with VLAN segmentation — the Trusted network is live on a U7 Lite access point; IoT and Guest segments are designed and staged. The lab segment still runs on a Netgear RAX80 by design, so lab addresses never move when the house network changes.
 - **Dashboard:** [Homelab Command Center](https://github.com/sylvesterserg/homelab-command-center) — Python snapshot script pulling node health, guests, and storage from the Proxmox API into one dashboard, refreshed hourly
 
+### Tech stack
+
+- **Virtualization & compute:** Proxmox VE · Docker · QNAP NAS
+- **Operating systems:** Rocky Linux / RHEL · Ubuntu · Debian
+- **Automation & CI:** Ansible · n8n · GitHub Actions · Python
+- **Networking:** UniFi (Cloud Gateway Ultra, U7 Lite) · VLAN segmentation · Tailscale · NGINX · firewalld
+- **Identity & security:** Keycloak · OpenSCAP (CIS / STIG) · Cloudflare (Pages, Workers, Turnstile)
+- **Business & content:** Zoho CRM · Git / GitHub · Substack
+
 ---
 
 ## 02 Skills
