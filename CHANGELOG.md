@@ -2,6 +2,7 @@
 
 ## 2026-12-06
 
+- Links line now leads with the portfolio site (https://sylvesterserg.github.io/), the terminal-style visual version of this profile.
 - README reworked (Nika Tolordava / nitaru.github.io inspo): one-line hook, numbered sections 01-06, Skills table gains a Where column (Production / Lab / Learning), new 04 What broke postmortems section, UniFi facts corrected to live (gateway + Trusted VLAN on U7 Lite adopted, IoT/Guest staged, lab stays on RAX80 by design).
 
 ## 2026-11-22
