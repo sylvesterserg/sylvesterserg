@@ -8,7 +8,7 @@ Linux & Infrastructure Builder · Founder, Sylvect IT Services · Creator, SlyBu
 
 I build in Proxmox, Linux, and Ansible, document it with real commands and real screenshots, and publish the full build logs on SlyBuilds. Through Sylvect IT Services, I bring that same infrastructure work to small businesses across NJ and NYC.
 
-**Links:** [SlyBuilds on Substack](https://slybuilds.substack.com) · [sylvect.biz](https://sylvect.biz) · [LinkedIn](https://www.linkedin.com/in/sylvester-sergeant/) · [Threads @sergeant_sly](https://www.threads.com/@sergeant_sly) · [Instagram @sylvect_it_solutions](https://www.instagram.com/sylvect_it_solutions)
+**Links:** [Portfolio](https://sylvesterserg.github.io/) · [SlyBuilds on Substack](https://slybuilds.substack.com) · [sylvect.biz](https://sylvect.biz) · [LinkedIn](https://www.linkedin.com/in/sylvester-sergeant/) · [Threads @sergeant_sly](https://www.threads.com/@sergeant_sly) · [Instagram @sylvect_it_solutions](https://www.instagram.com/sylvect_it_solutions)
 
 ---
 
