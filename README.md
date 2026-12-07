@@ -50,6 +50,7 @@ Where I test infrastructure, automation, and identity before it touches anyone e
 - **Networking:** UniFi (Cloud Gateway Ultra, U7 Lite) · VLAN segmentation · Tailscale · NGINX · firewalld
 - **Identity & security:** Keycloak · OpenSCAP (CIS / STIG) · Cloudflare (Pages, Workers, Turnstile)
 - **Business & content:** Zoho CRM · Git / GitHub · Substack
+- **Enterprise IT support:** Salesforce Service Cloud · Ivanti Neurons MDM · Chef · Duo · YubiKey / FIDO2 & passkeys · Cisco Secure Client VPN · Google Workspace · Keeper · FileVault / BitLocker / PKI · macOS · Windows · ChromeOS · iOS · Android
 
 ---
 
