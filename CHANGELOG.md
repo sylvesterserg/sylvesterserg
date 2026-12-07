@@ -2,6 +2,8 @@
 
 ## 2026-12-06
 
+- Tech Stack gained an Enterprise IT support line (Salesforce Service Cloud, Ivanti Neurons MDM, Duo, YubiKey/FIDO2, Cisco Secure Client, endpoint platforms) — tools and skills named, no employer named.
+
 - Added a grouped Tech Stack section (virtualization/compute, operating systems, automation & CI, networking, identity & security, business & content), mirrored on sylvesterserg.github.io.
 
 - Added n8n work: Workflow automation (n8n) skill row (Production) and two project rows — Sylvect Lead Intake (live) and Content Distributor + Social Publisher.
